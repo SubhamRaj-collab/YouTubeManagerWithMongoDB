@@ -1,7 +1,7 @@
 from pymongo import MongoClient
 from bson import ObjectId
 
-client = MongoClient("mongodb+srv://youtubepy:you1py23@cluster0.h3tx74g.mongodb.net/")
+client = MongoClient("")
 #Not a good idea to include id and password in code files
 #SSL problem is handled by mongo client itself
 
@@ -29,7 +29,7 @@ def update_video(video_id, new_name, new_time):
     #ObjectId is used to convert string id to mongoDB object id
 
 def delete_video(video_id):
-    video_collection.delete_one({"_id": ObjectId(video_id)})
+    video_collection.delete_one({"_id": ObjectId(video_id) })
 
 def main():
     while True:
